@@ -1,0 +1,1455 @@
+{
+ "_note": "shoulders: left up, right up, left forward, right forward (degrees). head and chest: down, tilt, turn. look: eyes sideways, eyes up (-1..1). arms: wrist = out, forward, up from the shoulder, in arm lengths.",
+ "feelings": {
+  "neutral": {
+   "use": "nothing has happened yet",
+   "face": {},
+   "shoulders": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "head": [
+    0,
+    0,
+    0
+   ],
+   "chest": [
+    0,
+    0,
+    0
+   ],
+   "arms": "rest",
+   "again": [
+    0,
+    0,
+    0
+   ]
+  },
+  "happy": {
+   "use": "good news, a present, a friend arrives",
+   "face": {
+    "BRW_Joy": 1,
+    "EYE_Joy": 1,
+    "MTH_Joy": 0.85
+   },
+   "shoulders": [
+    14,
+    14,
+    8,
+    8
+   ],
+   "head": [
+    -3,
+    8,
+    0
+   ],
+   "chest": [
+    -2,
+    -2,
+    0
+   ],
+   "arms": "cheer",
+   "blush": 0.6
+  },
+  "laugh": {
+   "use": "a joke, something silly",
+   "face": {
+    "BRW_Joy": 1,
+    "EYE_Joy": 1,
+    "MTH_Joy": 1,
+    "MTH_A": 0.25
+   },
+   "shoulders": [
+    17,
+    16,
+    10,
+    10
+   ],
+   "head": [
+    -10,
+    -6,
+    0
+   ],
+   "chest": [
+    -4,
+    2,
+    0
+   ],
+   "arms": "heart",
+   "blush": 0.4,
+   "shake": 1.2
+  },
+  "soft smile": {
+   "use": "something kind, a quiet nice moment",
+   "face": {
+    "BRW_Fun": 0.7,
+    "EYE_Fun": 0.35,
+    "MTH_Fun": 0.9
+   },
+   "shoulders": [
+    8,
+    8,
+    5,
+    5
+   ],
+   "head": [
+    2,
+    5,
+    2
+   ],
+   "chest": [
+    0,
+    0,
+    0
+   ],
+   "arms": "clasp",
+   "blush": 0.3
+  },
+  "smirk": {
+   "use": "a clever plan, winning a bet",
+   "face": {
+    "BRW_Angry": 0.8,
+    "EYE_Fun": 0.55,
+    "MTH_Fun": 0.9
+   },
+   "shoulders": [
+    12,
+    -3,
+    6,
+    0
+   ],
+   "head": [
+    4,
+    -7,
+    -6
+   ],
+   "chest": [
+    0,
+    -4,
+    0
+   ],
+   "arms": "one_hip",
+   "look": [
+    0.6,
+    0
+   ]
+  },
+  "wink": {
+   "use": "a secret, a promise, a joke shared with us",
+   "face": {
+    "BRW_Joy": 0.6,
+    "EYE_Joy_R": 1,
+    "MTH_Fun": 1
+   },
+   "shoulders": [
+    3,
+    11,
+    2,
+    7
+   ],
+   "head": [
+    0,
+    -9,
+    3
+   ],
+   "chest": [
+    0,
+    3,
+    0
+   ],
+   "arms": "wave",
+   "blush": 0.4
+  },
+  "relieved": {
+   "use": "it was nothing bad after all",
+   "face": {
+    "BRW_Fun": 0.7,
+    "EYE_Close": 1,
+    "MTH_Fun": 0.75
+   },
+   "shoulders": [
+    -9,
+    -9,
+    0,
+    0
+   ],
+   "head": [
+    -6,
+    4,
+    0
+   ],
+   "chest": [
+    -3,
+    0,
+    0
+   ],
+   "arms": "heart"
+  },
+  "curious": {
+   "use": "a strange sound, an unknown box, a question",
+   "face": {
+    "BRW_Surprised": 1.2,
+    "EYE_Spread": 0.4,
+    "MTH_Small": 0.3,
+    "MTH_O": 0.15
+   },
+   "shoulders": [
+    2,
+    8,
+    2,
+    5
+   ],
+   "head": [
+    -1,
+    12,
+    3
+   ],
+   "chest": [
+    4,
+    2,
+    0
+   ],
+   "arms": "chin"
+  },
+  "shy": {
+   "use": "a compliment, a crush",
+   "face": {
+    "BRW_Sorrow": 1.2,
+    "EYE_Sorrow": 0.25,
+    "MTH_Fun": 0.6,
+    "MTH_Small": 0.35
+   },
+   "shoulders": [
+    16,
+    16,
+    12,
+    12
+   ],
+   "head": [
+    10,
+    -6,
+    -10
+   ],
+   "chest": [
+    4,
+    0,
+    -3
+   ],
+   "arms": "clasp",
+   "blush": 1.0,
+   "look": [
+    -1,
+    -0.7
+   ]
+  },
+  "embarrassed": {
+   "use": "somebody saw it, said the wrong thing",
+   "face": {
+    "BRW_Sorrow": 1.6,
+    "EYE_Surprised": 0.3,
+    "MTH_Sorrow": 0.8
+   },
+   "shoulders": [
+    19,
+    19,
+    13,
+    13
+   ],
+   "head": [
+    5,
+    3,
+    4
+   ],
+   "chest": [
+    -2,
+    0,
+    0
+   ],
+   "arms": "cheeks",
+   "blush": 1.0
+  },
+  "surprised": {
+   "use": "something suddenly appears or is gone",
+   "face": {
+    "BRW_Surprised": 1.5,
+    "EYE_Surprised": 0.75,
+    "EYE_Spread": 0.6,
+    "MTH_O": 0.8
+   },
+   "shoulders": [
+    15,
+    15,
+    3,
+    3
+   ],
+   "head": [
+    -7,
+    0,
+    0
+   ],
+   "chest": [
+    -5,
+    0,
+    0
+   ],
+   "arms": "open",
+   "fast": 1.9,
+   "again": [
+    7,
+    3,
+    0
+   ]
+  },
+  "scared": {
+   "use": "a ghost, a storm, a spider",
+   "face": {
+    "BRW_Sorrow": 1.7,
+    "EYE_Surprised": 1,
+    "MTH_Surprised": 0.4,
+    "MTH_I": 0.35
+   },
+   "shoulders": [
+    22,
+    20,
+    14,
+    14
+   ],
+   "head": [
+    6,
+    -6,
+    10
+   ],
+   "chest": [
+    -9,
+    -3,
+    8
+   ],
+   "arms": "guard",
+   "fast": 2.2,
+   "shake": 0.5
+  },
+  "worried": {
+   "use": "somebody is late, a lost key",
+   "face": {
+    "BRW_Sorrow": 1.8,
+    "EYE_Sorrow": 0.4,
+    "MTH_Sorrow": 1.1
+   },
+   "shoulders": [
+    10,
+    8,
+    8,
+    8
+   ],
+   "head": [
+    5,
+    2,
+    -6
+   ],
+   "chest": [
+    2,
+    0,
+    0
+   ],
+   "arms": "heart",
+   "look": [
+    0.6,
+    -0.3
+   ],
+   "again": [
+    2,
+    0,
+    8
+   ]
+  },
+  "sad": {
+   "use": "a goodbye, something is broken or gone",
+   "face": {
+    "BRW_Sorrow": 1.6,
+    "EYE_Sorrow": 0.9,
+    "MTH_Sorrow": 0.9
+   },
+   "shoulders": [
+    -10,
+    -10,
+    12,
+    12
+   ],
+   "head": [
+    4,
+    6,
+    4
+   ],
+   "chest": [
+    8,
+    0,
+    0
+   ],
+   "arms": "rest",
+   "look": [
+    0,
+    -0.45
+   ],
+   "again": [
+    4,
+    3,
+    -4
+   ]
+  },
+  "crying": {
+   "use": "it is too much",
+   "face": {
+    "BRW_Sorrow": 1.8,
+    "EYE_Sorrow": 0.6,
+    "EYE_Close": 0.62,
+    "MTH_Sorrow": 1,
+    "MTH_Surprised": 0.35
+   },
+   "shoulders": [
+    17,
+    17,
+    13,
+    13
+   ],
+   "head": [
+    9,
+    5,
+    0
+   ],
+   "chest": [
+    8,
+    0,
+    0
+   ],
+   "arms": "both_heart",
+   "blush": 0.7,
+   "tear": 1.0,
+   "life": "sob"
+  },
+  "tired": {
+   "use": "homework, a long day, no sleep",
+   "face": {
+    "BRW_Sorrow": 1,
+    "EYE_Close": 0.55,
+    "MTH_O": 0.12
+   },
+   "shoulders": [
+    -14,
+    -12,
+    9,
+    9
+   ],
+   "head": [
+    8,
+    -6,
+    -8
+   ],
+   "chest": [
+    9,
+    -3,
+    0
+   ],
+   "arms": "rest",
+   "look": [
+    0,
+    -0.6
+   ]
+  },
+  "annoyed": {
+   "use": "again, somebody touched it, waiting too long",
+   "face": {
+    "BRW_Angry": 1.1,
+    "EYE_Close": 0.32,
+    "MTH_Sorrow": 0.9
+   },
+   "shoulders": [
+    6,
+    6,
+    -3,
+    -3
+   ],
+   "head": [
+    -2,
+    -4,
+    10
+   ],
+   "chest": [
+    0,
+    0,
+    4
+   ],
+   "arms": "hip",
+   "look": [
+    -1,
+    0
+   ],
+   "again": [
+    -3,
+    3,
+    3
+   ]
+  },
+  "angry": {
+   "use": "somebody did it on purpose",
+   "face": {
+    "BRW_Angry": 1.8,
+    "EYE_Angry": 1.2,
+    "MTH_Sorrow": 1.1,
+    "MTH_I": 0.3
+   },
+   "shoulders": [
+    10,
+    10,
+    8,
+    8
+   ],
+   "head": [
+    11,
+    3,
+    0
+   ],
+   "chest": [
+    5,
+    0,
+    0
+   ],
+   "arms": "fists",
+   "again": [
+    -3,
+    -5,
+    3
+   ],
+   "shake": 0.45
+  },
+  "furious": {
+   "use": "that was the last straw",
+   "face": {
+    "BRW_Angry": 1.9,
+    "EYE_Angry": 1.2,
+    "MTH_I": 0.9,
+    "MTH_A": 0.45,
+    "MTH_Sorrow": 0.5
+   },
+   "shoulders": [
+    16,
+    16,
+    14,
+    14
+   ],
+   "head": [
+    9,
+    0,
+    0
+   ],
+   "chest": [
+    10,
+    0,
+    0
+   ],
+   "arms": "fist_up",
+   "blush": 0.4,
+   "fast": 1.4,
+   "shake": 0.8,
+   "again": [
+    -4,
+    4,
+    0
+   ]
+  },
+  "determined": {
+   "use": "a decision, now or never",
+   "face": {
+    "BRW_Angry": 1.4,
+    "EYE_Angry": 0.8,
+    "MTH_Large": 0.25
+   },
+   "shoulders": [
+    -4,
+    -4,
+    -8,
+    -8
+   ],
+   "head": [
+    4,
+    0,
+    0
+   ],
+   "chest": [
+    -6,
+    0,
+    0
+   ],
+   "arms": "fist_up"
+  }
+ },
+ "arms": {
+  "rest": [
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   }
+  ],
+  "clasp": [
+   {
+    "wrist": [
+     -0.09,
+     0.44,
+     -0.55
+    ],
+    "fingers": [
+     -0.86,
+     0.34,
+     -0.22
+    ],
+    "palm": [
+     0.05,
+     -0.86,
+     0.18
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     -0.12,
+     0.5,
+     -0.55
+    ],
+    "fingers": [
+     -0.86,
+     0.24,
+     -0.22
+    ],
+    "palm": [
+     0.05,
+     -0.86,
+     0.18
+    ],
+    "hand": "soft"
+   }
+  ],
+  "heart": [
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     -0.2,
+     0.46,
+     -0.24
+    ],
+    "fingers": [
+     -0.84,
+     0.12,
+     0.52
+    ],
+    "palm": [
+     0.05,
+     -1.0,
+     0.05
+    ],
+    "hand": "flat",
+    "elbow": [
+     0.9,
+     0.15,
+     -0.6
+    ]
+   }
+  ],
+  "both_heart": [
+   {
+    "wrist": [
+     -0.18,
+     0.42,
+     -0.18
+    ],
+    "fingers": [
+     -0.84,
+     0.12,
+     0.52
+    ],
+    "palm": [
+     0.05,
+     -1.0,
+     0.05
+    ],
+    "hand": "flat",
+    "elbow": [
+     0.9,
+     0.15,
+     -0.6
+    ]
+   },
+   {
+    "wrist": [
+     -0.18,
+     0.5,
+     -0.28
+    ],
+    "fingers": [
+     -0.86,
+     0.1,
+     0.42
+    ],
+    "palm": [
+     0.05,
+     -1.0,
+     0.05
+    ],
+    "hand": "flat",
+    "elbow": [
+     0.9,
+     0.15,
+     -0.6
+    ]
+   }
+  ],
+  "open": [
+   {
+    "wrist": [
+     0.24,
+     0.36,
+     -0.2
+    ],
+    "fingers": [
+     0.3,
+     0.12,
+     1.0
+    ],
+    "palm": [
+     0.1,
+     1.0,
+     0.05
+    ],
+    "hand": "open"
+   },
+   {
+    "wrist": [
+     0.24,
+     0.36,
+     -0.26
+    ],
+    "fingers": [
+     0.3,
+     0.12,
+     1.0
+    ],
+    "palm": [
+     0.1,
+     1.0,
+     0.05
+    ],
+    "hand": "open"
+   }
+  ],
+  "talk": [
+   {
+    "wrist": [
+     0.16,
+     0.54,
+     -0.34
+    ],
+    "fingers": [
+     0.25,
+     0.75,
+     0.5
+    ],
+    "palm": [
+     -0.4,
+     -0.25,
+     0.85
+    ],
+    "hand": "open"
+   },
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   }
+  ],
+  "hip": [
+   {
+    "wrist": [
+     0.1,
+     0.02,
+     -0.66
+    ],
+    "fingers": [
+     -0.55,
+     0.62,
+     -0.5
+    ],
+    "palm": [
+     -1.0,
+     -0.1,
+     -0.1
+    ],
+    "hand": "soft",
+    "elbow": [
+     1.0,
+     -0.45,
+     0.0
+    ]
+   },
+   {
+    "wrist": [
+     0.1,
+     0.02,
+     -0.66
+    ],
+    "fingers": [
+     -0.55,
+     0.62,
+     -0.5
+    ],
+    "palm": [
+     -1.0,
+     -0.1,
+     -0.1
+    ],
+    "hand": "soft",
+    "elbow": [
+     1.0,
+     -0.45,
+     0.0
+    ]
+   }
+  ],
+  "one_hip": [
+   {
+    "wrist": [
+     0.1,
+     0.02,
+     -0.66
+    ],
+    "fingers": [
+     -0.55,
+     0.62,
+     -0.5
+    ],
+    "palm": [
+     -1.0,
+     -0.1,
+     -0.1
+    ],
+    "hand": "soft",
+    "elbow": [
+     1.0,
+     -0.45,
+     0.0
+    ]
+   },
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   }
+  ],
+  "chin": [
+   {
+    "wrist": [
+     -0.28,
+     0.42,
+     -0.44
+    ],
+    "fingers": [
+     -0.88,
+     0.1,
+     -0.1
+    ],
+    "palm": [
+     0.05,
+     -0.9,
+     0.2
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     -0.22,
+     0.4,
+     -0.02
+    ],
+    "fingers": [
+     -0.42,
+     -0.05,
+     0.88
+    ],
+    "palm": [
+     -0.45,
+     -0.85,
+     0.0
+    ],
+    "hand": "pinch"
+   }
+  ],
+  "fists": [
+   {
+    "wrist": [
+     0.12,
+     0.1,
+     -0.8
+    ],
+    "fingers": [
+     0.02,
+     0.35,
+     -0.9
+    ],
+    "palm": [
+     -0.95,
+     0.1,
+     0.1
+    ],
+    "hand": "fist"
+   },
+   {
+    "wrist": [
+     0.12,
+     0.1,
+     -0.8
+    ],
+    "fingers": [
+     0.02,
+     0.35,
+     -0.9
+    ],
+    "palm": [
+     -0.95,
+     0.1,
+     0.1
+    ],
+    "hand": "fist"
+   }
+  ],
+  "fist_up": [
+   {
+    "wrist": [
+     0.02,
+     0.42,
+     -0.2
+    ],
+    "fingers": [
+     -0.1,
+     0.1,
+     1.0
+    ],
+    "palm": [
+     -0.75,
+     -0.65,
+     0
+    ],
+    "hand": "fist"
+   },
+   {
+    "wrist": [
+     0.1,
+     0.1,
+     -0.78
+    ],
+    "fingers": [
+     -0.05,
+     0.45,
+     -0.8
+    ],
+    "palm": [
+     -0.95,
+     0.0,
+     0.1
+    ],
+    "hand": "fist"
+   }
+  ],
+  "cheer": [
+   {
+    "wrist": [
+     0.1,
+     0.34,
+     0.02
+    ],
+    "fingers": [
+     -0.05,
+     0.05,
+     1.0
+    ],
+    "palm": [
+     -0.75,
+     -0.6,
+     0
+    ],
+    "hand": "fist",
+    "elbow": [
+     0.8,
+     0.1,
+     -0.9
+    ]
+   },
+   {
+    "wrist": [
+     0.1,
+     0.34,
+     0.02
+    ],
+    "fingers": [
+     -0.05,
+     0.05,
+     1.0
+    ],
+    "palm": [
+     -0.75,
+     -0.6,
+     0
+    ],
+    "hand": "fist",
+    "elbow": [
+     0.8,
+     0.1,
+     -0.9
+    ]
+   }
+  ],
+  "guard": [
+   {
+    "wrist": [
+     0.06,
+     0.52,
+     -0.12
+    ],
+    "fingers": [
+     -0.1,
+     0.15,
+     0.95
+    ],
+    "palm": [
+     -0.05,
+     0.98,
+     -0.1
+    ],
+    "hand": "open"
+   },
+   {
+    "wrist": [
+     0.1,
+     0.46,
+     -0.24
+    ],
+    "fingers": [
+     -0.05,
+     0.15,
+     0.95
+    ],
+    "palm": [
+     -0.05,
+     0.98,
+     -0.1
+    ],
+    "hand": "open"
+   }
+  ],
+  "cheeks": [
+   {
+    "wrist": [
+     0.02,
+     0.2,
+     0.0
+    ],
+    "fingers": [
+     -0.1,
+     -0.05,
+     1.0
+    ],
+    "palm": [
+     -0.9,
+     -0.45,
+     0.1
+    ],
+    "hand": "flat",
+    "elbow": [
+     0.7,
+     0.2,
+     -0.8
+    ]
+   },
+   {
+    "wrist": [
+     0.02,
+     0.2,
+     0.0
+    ],
+    "fingers": [
+     -0.1,
+     -0.05,
+     1.0
+    ],
+    "palm": [
+     -0.9,
+     -0.45,
+     0.1
+    ],
+    "hand": "flat",
+    "elbow": [
+     0.7,
+     0.2,
+     -0.8
+    ]
+   }
+  ],
+  "head": [
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     0.06,
+     0.18,
+     0.42
+    ],
+    "fingers": [
+     -0.75,
+     -0.25,
+     0.4
+    ],
+    "palm": [
+     -0.45,
+     -0.35,
+     -0.85
+    ],
+    "hand": "soft",
+    "elbow": [
+     1.0,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  "wave": [
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   },
+   {
+    "wrist": [
+     0.26,
+     0.32,
+     0.26
+    ],
+    "fingers": [
+     0.12,
+     0.05,
+     1.0
+    ],
+    "palm": [
+     0.05,
+     0.98,
+     0.0
+    ],
+    "hand": "open",
+    "wave": 1
+   }
+  ],
+  "point": [
+   {
+    "wrist": [
+     -0.02,
+     0.86,
+     0.02
+    ],
+    "fingers": [
+     -0.05,
+     1.0,
+     0.05
+    ],
+    "palm": [
+     -0.3,
+     0,
+     -1.0
+    ],
+    "hand": "point"
+   },
+   {
+    "wrist": [
+     0.14,
+     0.05,
+     -0.965
+    ],
+    "fingers": [
+     0.02,
+     -0.1,
+     -1.0
+    ],
+    "palm": [
+     -1.0,
+     0.12,
+     -0.05
+    ],
+    "hand": "soft"
+   }
+  ]
+ },
+ "hands": {
+  "soft": {
+   "Index": [
+    16,
+    24,
+    12
+   ],
+   "Middle": [
+    20,
+    28,
+    14
+   ],
+   "Ring": [
+    24,
+    32,
+    16
+   ],
+   "Little": [
+    24,
+    32,
+    16
+   ],
+   "Thumb": [
+    6,
+    10,
+    8
+   ]
+  },
+  "open": {
+   "Index": [
+    2,
+    6,
+    4
+   ],
+   "Middle": [
+    4,
+    8,
+    5
+   ],
+   "Ring": [
+    6,
+    12,
+    6
+   ],
+   "Little": [
+    6,
+    12,
+    6
+   ],
+   "Thumb": [
+    -6,
+    4,
+    0
+   ]
+  },
+  "flat": {
+   "Index": [
+    4,
+    6,
+    3
+   ],
+   "Middle": [
+    5,
+    7,
+    3
+   ],
+   "Ring": [
+    7,
+    9,
+    4
+   ],
+   "Little": [
+    7,
+    9,
+    4
+   ],
+   "Thumb": [
+    4,
+    8,
+    4
+   ]
+  },
+  "fist": {
+   "Index": [
+    66,
+    90,
+    45
+   ],
+   "Middle": [
+    68,
+    92,
+    45
+   ],
+   "Ring": [
+    70,
+    92,
+    45
+   ],
+   "Little": [
+    70,
+    92,
+    45
+   ],
+   "Thumb": [
+    26,
+    38,
+    34
+   ]
+  },
+  "point": {
+   "Index": [
+    3,
+    5,
+    3
+   ],
+   "Middle": [
+    66,
+    90,
+    45
+   ],
+   "Ring": [
+    70,
+    92,
+    45
+   ],
+   "Little": [
+    70,
+    92,
+    45
+   ],
+   "Thumb": [
+    24,
+    36,
+    30
+   ]
+  },
+  "pinch": {
+   "Index": [
+    34,
+    46,
+    22
+   ],
+   "Middle": [
+    38,
+    50,
+    24
+   ],
+   "Ring": [
+    44,
+    54,
+    26
+   ],
+   "Little": [
+    44,
+    54,
+    26
+   ],
+   "Thumb": [
+    16,
+    22,
+    16
+   ]
+  }
+ }
+}
